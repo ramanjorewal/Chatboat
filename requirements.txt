@@ -1,0 +1,25 @@
+# Core
+#transformers
+faiss-cpu
+langchain
+langchain-community  # added
+#you
+transformers>=4.53.0
+torch
+accelerate
+
+sentence-transformers
+# Web Search
+google-api-python-client
+# UI
+PyQt6
+#pyqt6-tools
+# Notifications
+win10toast; platform_system == "Windows"
+pync; platform_system == "Darwin"
+# AWS
+boto3
+# Packaging
+pyinstaller
+
+python-dotenv
