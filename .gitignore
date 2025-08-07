@@ -1,34 +1,73 @@
 # Python
 __pycache__/
 *.py[cod]
+*$py.class
 *.so
-*.egg
-*.egg-info/
-dist/
+.Python
 build/
+develop-eggs/
+dist/
+downloads/
+eggs/
 .eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
 
-# Jupyter
-.ipynb_checkpoints/
-
-# VSCode
-.vscode/
-
-# Environment
+# Virtual environments
 .env
-.env.*
-.venv/
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
 
 # OS
 .DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
 Thumbs.db
 
-# Model/Cache
+# Project specific
 hf_cache/
 offload/
+*.log
+.env.local
+.env.production
 
-# PyInstaller
-*.spec
+# Model files (if any are downloaded)
+models/
+*.bin
+*.safetensors
 
-# AWS
-*.pem
+# Temporary files
+temp/
+tmp/
+*.tmp
+
+# AWS credentials (if any)
+.aws/
+credentials
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
